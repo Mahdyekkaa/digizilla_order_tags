@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="digizilla_order_tags.OrderTagsPopup">
+        <Dialog title="'Order Tags'">
+           <div class="p-3">
+    <t t-foreach="records" t-as="tag" t-key="tag.id">
+        <label class="d-flex align-items-center gap-2">
+            <input
+                    type="radio"
+                    name="tag_radio"
+                    t-att-value="tag.id"
+                    t-on-change="() => this.onSelectTag(tag.id)"
+            />
+            <t t-esc="tag.name"/>
+        </label>
+    </t>
+</div>
+
+        </Dialog>
+    </t>
+</templates>

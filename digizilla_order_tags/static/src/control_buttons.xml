@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="pos_order_tags.ControlButtons" t-inherit="point_of_sale.ControlButtons" t-inherit-mode="extension">
+        <!-- Add Tags button before Actions button -->
+        <xpath expr="//button[@class='more-btn btn btn-light btn-lg flex-shrink-0']" position="before">
+            <button 
+                class="btn btn-light btn-lg flex-shrink-0 tags-btn"
+                t-if="!props.showRemainingButtons and !ui.isSmall"
+                t-on-click="() => props.onClickOrderTags &amp;&amp; props.onClickOrderTags()">
+                <i class="fa fa-tags me-2"/>
+                Tags1
+            </button>
+        </xpath>
+    </t>
+</templates>
+
+

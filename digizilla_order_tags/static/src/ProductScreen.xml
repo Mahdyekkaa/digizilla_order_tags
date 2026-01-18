@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="pos_order_tags.ProductScreen"
+       t-inherit="point_of_sale.ProductScreen"
+       t-inherit-mode="extension">
+
+        <xpath expr="//ControlButtons" position="attributes">
+            <attribute name="onClickOrderTags.bind">
+                onClickOrderTags
+            </attribute>
+        </xpath>
+
+    </t>
+
+</templates>
